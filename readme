@@ -1,0 +1,20 @@
+# LedgerPulse
+
+Open-source financial reconciliation and invoice-matching CLI/SDK for B2B operations teams.
+
+## Overview
+
+LedgerPulse helps small finance and engineering teams automate invoice matching, reconcile payment ledgers, and export audit-ready records without relying on fragile spreadsheets or heavy enterprise middleware.
+
+## Planned Features
+
+* Deterministic invoice-to-payment matching rules
+* Idempotent webhook ingestion for payment events
+* Audit trail logging and CSV/ERP export adapters
+* CLI and SDK workflows for local testing and CI pipelines
+
+## Quick Start
+
+```bash
+git clone [https://github.com/wilambo125-maker/ledgerpulse.git](https://github.com/wilambo125-maker/ledgerpulse.git)
+cd ledgerpulse
